@@ -150,6 +150,18 @@ h1 {
   text-wrap: balance;
 }
 .title-line { display: block; white-space: nowrap; }
+.hero-venue {
+  display: inline-block;
+  margin: 16px auto 0;
+  padding: 6px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
 h2 { max-width: 860px; font-family: var(--display); font-size: 3rem; font-weight: 760; }
 h3 { font-size: 1.2rem; }
 .hero-copy {
